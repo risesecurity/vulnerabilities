@@ -1,5 +1,7 @@
 # Vulnerabilities
 
+- [CVE-2006-4178](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2006-4178)  
+  Integer signedness error in the i386_set_ldt call in FreeBSD 5.5, and possibly earlier versions down to 5.2, allows local users to cause a denial of service (crash) via unspecified arguments that use negative signed integers to cause the bzero function to be called with a large length parameter, a different vulnerability than CVE-2006-4172.
 - [CVE-2006-4172](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2006-4172)  
   Integer overflow vulnerability in the i386_set_ldt call in FreeBSD 5.5, and possibly earlier versions down to 5.2, allows local users to cause a denial of service (crash) and possibly execute arbitrary code via unspecified vectors, a different vulnerability than CVE-2006-4178.
 - [CVE-2006-4655](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2006-4655)  

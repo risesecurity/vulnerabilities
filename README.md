@@ -1,5 +1,7 @@
 # Vulnerabilities
 
+- [CVE-2007-5245](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2007-5245)  
+  Multiple stack-based buffer overflows in Firebird LI 1.5.3.4870 and 1.5.4.4910, and WI 1.5.3.4870 and 1.5.4.4910, allow remote attackers to execute arbitrary code via (1) a long service attach request on TCP port 3050 to the SVC_attach function or (2) unspecified vectors involving the INET_connect function.
 - [CVE-2007-5244](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2007-5244)  
   Stack-based buffer overflow in Borland InterBase LI 8.0.0.53 through 8.1.0.253 on Linux, and possibly unspecified versions on Solaris, allows remote attackers to execute arbitrary code via a long attach request on TCP port 3050 to the open_marker_file function.
 - [CVE-2007-5243](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2007-5243)  

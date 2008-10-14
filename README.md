@@ -1,5 +1,7 @@
 # Vulnerabilities
 
+- [CVE-2008-4556](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2008-4556)  
+  Stack-based buffer overflow in the adm_build_path function in sadmind in Sun Solstice AdminSuite on Solaris 8 and 9 allows remote attackers to execute arbitrary code via a crafted request.
 - [CVE-2007-4684](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2007-4684)  
   Integer overflow in the kernel in Apple Mac OS X 10.4 through 10.4.10 allows local users to execute arbitrary code via a large num_sels argument to the i386_set_ldt system call.
 - [CVE-2007-5246](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2007-5246)  

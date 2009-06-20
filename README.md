@@ -1,5 +1,7 @@
 # Vulnerabilities
 
+- [CVE-2009-2727](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2009-2727)  
+  Stack-based buffer overflow in the _tt_internal_realpath function in the ToolTalk library (libtt.a) in IBM AIX 5.2.0, 5.3.0, 5.3.7 through 5.3.10, and 6.1.0 through 6.1.3, when the rpc.ttdbserver daemon is enabled in /etc/inetd.conf, allows remote attackers to execute arbitrary code via a long XDR-encoded ASCII string to remote procedure 15.
 - [CVE-2008-4556](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2008-4556)  
   Stack-based buffer overflow in the adm_build_path function in sadmind in Sun Solstice AdminSuite on Solaris 8 and 9 allows remote attackers to execute arbitrary code via a crafted request.
 - [CVE-2007-4684](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2007-4684)  
